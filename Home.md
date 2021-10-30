@@ -113,7 +113,7 @@ penyimpanan cloud yang mungkin yaitu firebase karena termasuk database yang rama
 Modul ini untuk mengatur bagaimana mekanisme dalam game seperti kontrol achevement,menambah gold,mengoleksi koin setiap tap, mengoleksi koin setiap satuan waktu
 Modul ini terdiri dari script gameManager.cs
 # 6.1.2 How To Use
-Bila terdapat sebuah kondisi di mana jumlah koin perlu ditambah maka harus dipanggil script game manager ke dalam script lain
+Hal yang harus dilakukan dalam game ini yaitu membuat tap area di mana ketika player melakukan tap maka koin akan bertambah.Kondisi ini menggunakan fungsi CollectByTap(vector3 tapPosition,Transform Parent) dan Addgold(output) untuk melakukan penambahan koin ketika di tap. Adapun Fungsi CollectByTap(vector3 tapPosition,Transform Parent) untuk menginsiasi text penambahan gold dan fungsi Addgold(output) yaitu untuk menambahkan gold ketika player melakukan tap. 
 # 7. Other Notes
 Modul ini digunakan untuk menggambarkan game Incremental
 
