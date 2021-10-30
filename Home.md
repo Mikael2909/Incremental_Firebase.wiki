@@ -97,7 +97,7 @@ penyimpanan cloud yang mungkin yaitu firebase karena termasuk database yang rama
 
 # 4. Technical Design
 ## 4.1 Class Diagram
-![alt text](https://github.com/Mikael2909/Incremental_Firebase/blob/main/class%20diagram.jpeg)
+![alt text](https://github.com/Mikael2909/Incremental_Firebase/blob/main/Class%20Diagram.jpg)
 ## 4.2 Activity Diagram
 ![alt text](https://github.com/Mikael2909/Incremental_Firebase/blob/main/Activity20Diagram.png)
 # 5. Administrative Data
